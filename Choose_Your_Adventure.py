@@ -21,13 +21,31 @@ def f3_guess_the_code(word):
         if count == 4:
             print("The goblin growls,'You have failed me for the last time! Prepare to meet your doom!'")
             return False
-    if word == code:
+    if word.lower() == code:
         print()
         print("The goblin grins evilly, 'I suppose you are not as impotent as I thought. Here is the map,\nas promised.' It passes you the aged scroll and dissapears silently into the tall grass.")   
         return True
-        
-def f4_decode_the_message():
-    e = 4
+
+def f4a_shift_letter(letter, shift):
+    alphabet = "abcdefghijklmnopqrstuvwxyz"
+    if letter not in alphabet:
+        return letter
+    else:
+        letter = ord(letter) - ord("a") + shift
+        letter = letter % 26
+        letter = alphabet[letter]
+        return letter
+
+def f4b_encode(message, shift):
+    result = ""
+    for digit in message.lower():
+        result = result + f4a_shift_letter(digit, shift)
+    return result    
+
+def f4c_decode_the_message(message, shift):
+    result = ""
+    result = f4b_encode(message, (shift * -1))
+    return result    
 
 def f5_the_maze():
     f = 5
@@ -50,8 +68,8 @@ while choice_0 not in ["1", "2", "3"]:
 
 if choice_0 == "1":
     print()
-    print("Excellent choice! The dwarf riding a goat is a steadfast and reliable hero who will\nserve you well on your journey.")
-    print("Your story begins on a lonely mountain trail, winding through the trees, the scent of adventure\nin the air.")
+    print("Excellent choice! The dwarf riding a goat is a steadfast and reliable hero who will serve you well\non your journey.")
+    print("Your story begins on a lonely mountain trail, winding through the trees, the scent of adventure in\nthe air.")
     print("Around a sharp corner, you come across a fork in the path. To the left, you see a wide, open valley. To the right, the path continues deeper into the forest.")
     print()
     choice_1 = input("Type '1' to turn left into the valley, or type '2' to turn right into the forest.")
@@ -62,17 +80,32 @@ if choice_0 == "1":
     if choice_1 == "1":
         print()
         print("You ride down into the valley, your goat easily traversing the rocky terrain. Tall grass grows on\neither side of the path, swaying and rustling in the breeze.")
-        print("You continue for some time until suddenly, a goblin leaps out from the tall grass and blocks your path. In one hand, it holds a short but deadly-looking sword, and in the other, a scroll of tattered yellow parchment.")
+        print("You continue for some time until suddenly, a goblin leaps out from the tall grass and blocks your\npath. In one hand, it holds a short but deadly-looking sword, and in the other, a scroll of tattered yellow parchment.")
         print()
         print("The goblin snarls, 'stop! you may go no further until you have answered my riddle. Answer correctly, and I will give you this map that leads to untold treasures. Answer incorrectly, and you will become acquainted with my sword. You have five guesses'.")
         guess = input("My riddle is this: What has a bed but never sleeps, can run but never walks, and has a mouth\nbut never talks?")
-        if f3_guess_the_code(guess):
-            print("You examine the map. It leads out of the meadow path and towards a rocky cliff")
-        else:
+        if not f3_guess_the_code(guess):
             print("The goblin lunges at you and pierces your side with its sword. You fall from your mount and\neverything goes black.")
-            print("GAME OVER")
+            print("GAME OVER")   
+        else:
+           print()
+           print("You examine the map. It leads out of the meadow path and towards a rocky cliff.")
+           print("You reach the base of the cliff. A secret message is carved into the stone.")
+           print()
+           inscription = "xs stir xli zeypx, orsgo xamgi amxl csyv pijx lerh xlir almwtiv xli wigvix asvh"
+           print(f"The inscription reads:\n{inscription}")
+           print("You realize each letter in the message is shifted, and if you guess the shift you can decode the\nsecret.")
+           print()
+           print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
+           decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
+           guess = int(input("Enter the shift to decode the message."))
+           result = f4c_decode_the_message(inscription, guess)
+           while result != decoded:
+               print(result)
+               guess = int(input("Hmm, that doesn't make sense. Try another shift."))
+               result = f4c_decode_the_message(inscription, guess)
+           print("Aha! You follow the instructions and whisper 'river' to the door.")
 
-        
     elif choice_1 == "2":
         print()
         print("You ride deeper into the forest, your goat's hooves clopping merrily on the stones.")
