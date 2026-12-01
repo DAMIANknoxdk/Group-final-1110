@@ -37,7 +37,8 @@ main,
 f3_guess_the_code,
 f4a_shift_letter,
 f4b_encode,
-f5_decode_the_message,
+f4c_decode_the_message,
+f5_sword_shield_spell,
 dwarf_on_a_goat
 
 Diego:
