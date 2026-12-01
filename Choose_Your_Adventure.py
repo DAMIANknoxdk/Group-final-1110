@@ -22,7 +22,7 @@ def f3_guess_the_code(word):
             return False
     if word.lower() == code:
         print()
-        print("The goblin grins evilly, 'I suppose you are not as impotent as I thought. Here is the map,\nas promised.' It passes you the aged scroll and dissapears silently into the tall grass.")   
+        print("The goblin grins evilly, 'I suppose you are not as impotent as I thought. Here is the map,\nas promised.' It passes you the aged scroll and disappears silently into the tall grass.")   
         return True
 
 def f4a_shift_letter(letter, shift):
@@ -138,7 +138,7 @@ def dwarf_on_a_goat():
                 print()
                 print("You win! The bandit leader passes you a sack of gold for your troubles and steps aside to let you pass.")
                 print("You accept the gold and continue on the path to the next town where you can spend your riches as you desire.")
-                print("ENDING: Gold and GLory.")
+                print("ENDING: Gold and Glory.")
                 break
             elif result == "draw":
                 print()
@@ -155,9 +155,9 @@ def dwarf_on_a_goat():
 def f6_combat_system():
     '''
     This functions allows the player to fight a Magical Guardian.
-    The plater chooses between Fire, Water and Earth.
+    The player chooses between Fire, Water and Earth.
     The Guardian randomly chooses an element. 
-    A draw allos the player to try again.
+    A draw allows the player to try again.
     '''
 
     print()
@@ -179,7 +179,7 @@ def f6_combat_system():
 
         if player == "1":
             player_spell = "fire"
-        if player == "2":
+        elif player == "2":
             player_spell = "water"
         else:
             player_spell = "earth"
@@ -302,7 +302,7 @@ def f8_final_battle_wr():
 
         if choice == "1":
             damage = random.randint(18, 25)
-            wizard_health -- damage
+            wizard_health -= damage
             print("Arcane comet deals", damage, "damage!")
 
         elif choice == "2":
@@ -363,7 +363,7 @@ def wizard_raccoon():
     '''
     This function controls the Wizard Raccoon's storyline. 
     The player must defeat the Magical Guardian, create a potion and defeat the Dark Wizard to recover the stolen crystal. 
-    Losing any of the challegenges results in game over.
+    Losing any of the challenges results in game over.
     '''
 
     print()
@@ -374,7 +374,7 @@ def wizard_raccoon():
     print("You must recover it before the forest loses its magic.")
 
     print()
-    print("You travel tgrough the forest until you reach an old bridge.")
+    print("You travel through the forest until you reach an old bridge.")
     print("A Magical Guardian appears and challenges you to a duel.")
 
     if f6_combat_system() == False:
@@ -393,7 +393,7 @@ def wizard_raccoon():
         return
 
     print()
-    print("The magical doors opens!")
+    print("The magical door opens!")
     print("You enter the throne room and find the Dark Wizard.")
     print("He is holding the stolen crystal.")
     print("You must defeat him to save the forest!")
