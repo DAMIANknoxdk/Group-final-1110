@@ -1,9 +1,6 @@
 import random
 
 # List of our functions
-def main():
-    a = 0
-
 def f1_randomizer():
     b = 1
 
@@ -28,7 +25,7 @@ def f3_guess_the_code(word):
         print("The goblin grins evilly, 'I suppose you are not as impotent as I thought. Here is the map,\nas promised.' It passes you the aged scroll and dissapears silently into the tall grass.")   
         return True
 
-def f4_shift_letter(letter, shift):
+def f4a_shift_letter(letter, shift):
     """Shifts a lowercase letter forward in the alphabet by a specified number of positions. IF
     the character is not a lowercase letter, it is returned unchanged."""
     alphabet = "abcdefghijklmnopqrstuvwxyz"
@@ -40,28 +37,22 @@ def f4_shift_letter(letter, shift):
         letter = alphabet[letter]
         return letter
 
-def f5_encode(message, shift):
+def f4b_encode(message, shift):
     """Encodes a message by shifting each lowercase letter forward in the alphabet by a
     specified number of positions. Converts the message to lowercase before encoding.
     Non-letter characters remain unchanged."""
     result = ""
     for digit in message.lower():
-        result = result + f4_shift_letter(digit, shift)
+        result = result + f4a_shift_letter(digit, shift)
     return result    
 
-def f6_decode_the_message(message, shift):
+def f5_decode_the_message(message, shift):
     """Decodes an encoded message by shifting each letter backwards in the alphabet by a 
     specified number of positions. Uses the encoding function with a negative shift to
     reverse the original encoding."""
     result = ""
-    result = f5_encode(message, (shift * -1))
+    result = f4b_encode(message, (shift * -1))
     return result    
-
-def f7_combat_system():
-    g = 6
-
-def f8_potion_challenge():
-    h = 7
 
 def f6_combat_system():
     '''
@@ -322,7 +313,7 @@ def wizard_raccoon():
     print()
     print("CONGRATULATIONS!!")
     print("You completed the Wizard Raccoon's adventure!")
-    print("ENGING: TH GUARDINAN OF THE FOREST.")    
+    print("ENDING: THE GUARDIAN OF THE FOREST.")    
 
 # Start of game    
 print("Hello and welcome to this choose your own adventure game!\nIn this game, every decision you make will affect how your story ends, so choose wisely...")
@@ -354,7 +345,8 @@ if choice_0 == "1":
         guess = input("My riddle is this: What has a bed but never sleeps, can run but never walks, and has a mouth\nbut never talks?")
         if not f3_guess_the_code(guess):
             print("The goblin lunges at you and pierces your side with its sword. You fall from your mount and\neverything goes black.")
-            print("GAME OVER")   
+            print("GAME OVER")  
+            print("ENDING: Death by Goblin Sword.") 
         else:
            print()
            print("You examine the map. It leads out of the meadow path and towards a rocky cliff.")
@@ -367,12 +359,18 @@ if choice_0 == "1":
            print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
            decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
            guess = int(input("Enter the shift to decode the message."))
-           result = f6_decode_the_message(inscription, guess)
+           result = f5_decode_the_message(inscription, guess)
            while result != decoded:
                print(result)
                guess = int(input("Hmm, that doesn't make sense. Try another shift."))
-               result = f6_decode_the_message(inscription, guess)
+               print()
+               result = f5_decode_the_message(inscription, guess)
+           print()
+           print(f"The message reads '{decoded}'.")
            print("Aha! You follow the instructions and whisper 'river' to the door.")
+           print("The stone door opens with a loud rumble. Inside you find a mountain of gold and jewels.")
+           print("The treasure is yours! You have completed the dwarf's adventure.")
+           print("ENDING: Untold Riches.")
 
     elif choice_1 == "2":
         print()
@@ -380,7 +378,7 @@ if choice_0 == "1":
 
 elif choice_0 == "2":
     print()
-    print("You have chosen the wizard raccoon.")
+    wizard_raccoon()
 
 elif choice_0 == "3":
     print()
