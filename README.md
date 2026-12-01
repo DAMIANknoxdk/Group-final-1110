@@ -33,6 +33,7 @@ What it does not handle yet. Saying so scores better than staying quiet about it
 ## Individual contributions: Name — which functions they wrote.
 
 Frances:
+main,
 f3_guess_the_code,
 f4a_shift_letter,
 f4b_encode,
