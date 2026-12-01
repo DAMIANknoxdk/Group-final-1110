@@ -6,13 +6,24 @@
 
 ## Description
 What the project does, and for whom. Several paragraphs.
+
 Our project is a choose-your-own adventure game where each decision progresses the story in a different direction. You start by choosing your character. There is a dwarf riding a goat, a wizard raccoon, and a frog to choose from. Each character has their own story with minigames to play and different endings depending on how the user interacts with the code. 
 
 ## The files
 project.py — what main() does, and what each of your functions is for.
+
 The main() function asks the user what character they want to play with in the game, and the story proceeds from there. Depending which character they pick, the main() function will call the functions of the chosen story.
+The f3_guess_the_code function is designed to have the user guess the answer to a riddle. The riddle is the secret word that the user has five chances to guess or else the loop breaks. If the user guesses correctly, the story progresses.
+The f4a_shift_letter function shifts a lowercase letter forward in the alphabet by a specified number of positions. If the character is not a lowercase letter, it is returned unchanged. 
+The f4b_encode function loops through every character in a message and shifts each letter forward by a specified number of positions using the 4a_shift_letter function to encode a message. The function converts the message to lowercase before encoding and non-letter characters remain unchanged.
+The f4c_decode_the_message function uses the f4b_encode function with a negative shift to reverse the original encoding. It shifts every letter backwards in the alphabet by a specified number of positions.
+The f5_sword_shield_spell function is designed to have the user play a rock/paper/scissors style game against an opponent that randomly chooses one of the three moves. The function compares the user's move with the opponents and returns the result of the game.
+The dwarf_on_a_goat function controls the dwarf's storyline. If the user selects the dwarf as their player, The main() function calls this function to begin the dwarf's adventure.
+
 test_project.py — what each test checks.
+
 requirements.txt — which libraries, and why you need them.
+
 data/ — what is in it and where it came from.
 
 ## Design decisions
