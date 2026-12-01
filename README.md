@@ -12,13 +12,17 @@ Our project is a choose-your-own adventure game where each decision progresses t
 ## The files
 project.py — what main() does, and what each of your functions is for.
 
-The main() function asks the user what character they want to play with in the game, and the story proceeds from there. Depending which character they pick, the main() function will call the functions of the chosen story.
-The f3_guess_the_code function is designed to have the user guess the answer to a riddle. The riddle is the secret word that the user has five chances to guess or else the loop breaks. If the user guesses correctly, the story progresses.
-The f4a_shift_letter function shifts a lowercase letter forward in the alphabet by a specified number of positions. If the character is not a lowercase letter, it is returned unchanged. 
-The f4b_encode function loops through every character in a message and shifts each letter forward by a specified number of positions using the 4a_shift_letter function to encode a message. The function converts the message to lowercase before encoding and non-letter characters remain unchanged.
-The f4c_decode_the_message function uses the f4b_encode function with a negative shift to reverse the original encoding. It shifts every letter backwards in the alphabet by a specified number of positions.
-The f5_sword_shield_spell function is designed to have the user play a rock/paper/scissors style game against an opponent that randomly chooses one of the three moves. The function compares the user's move with the opponents and returns the result of the game.
-The dwarf_on_a_goat function controls the dwarf's storyline. If the user selects the dwarf as their player, The main() function calls this function to begin the dwarf's adventure.
+- The main() function asks the user what character they want to play with in the game, and the story proceeds from there. Depending which character they pick, the main() function will call the functions of the chosen story.<br>
+- The f3_guess_the_code function is designed to have the user guess the answer to a riddle. The riddle is the secret word that the user has five chances to guess or else the loop breaks. If the user guesses correctly, the story progresses.<br>
+- The f4a_shift_letter function shifts a lowercase letter forward in the alphabet by a specified number of positions. If the character is not a lowercase letter, it is returned unchanged.<br>
+- The f4b_encode function loops through every character in a message and shifts each letter forward by a specified number of positions using the 4a_shift_letter function to encode a message. The function converts the message to lowercase before encoding and non-letter characters remain unchanged.<br>
+- The f4c_decode_the_message function uses the f4b_encode function with a negative shift to reverse the original encoding. It shifts every letter backwards in the alphabet by a specified number of positions.<br>
+- The f5_sword_shield_spell function is designed to have the user play a rock/paper/scissors style game against an opponent that randomly chooses one of the three moves. The function compares the user's move with the opponents and returns the result of the game.<br>
+- The dwarf_on_a_goat function controls the dwarf's storyline. If the user selects the dwarf as their player, The main() function calls this function to begin the dwarf's adventure.<br>
+- f6_combat_system
+- f7_potion_challenge
+- f8_final_battle
+- wizard_raccoon
 
 test_project.py — what each test checks.
 
@@ -30,6 +34,9 @@ data/ — what is in it and where it came from.
 Why a dictionary here, why a list there, what you tried first and abandoned.
 This is the section I read most closely. Explain your reasoning, not just your
 structure.
+
+At first we had tried writing each character's story as a part of the main() function, but this made it very long and difficult to edit and navigate. Instead, we made each character's story into an individual function that is called by the main() function when the user selects their character. This made it much easier to make changes to the individual storylines without altering the entire main() function.
+
 
 ## How to run it
 pip install -r requirements.txt
@@ -44,19 +51,19 @@ What it does not handle yet. Saying so scores better than staying quiet about it
 ## Individual contributions: Name — which functions they wrote.
 
 Frances:
-main,
-f3_guess_the_code,
-f4a_shift_letter,
-f4b_encode,
-f4c_decode_the_message,
-f5_sword_shield_spell,
-dwarf_on_a_goat
+- main()
+- f3_guess_the_code
+- f4a_shift_letter
+- f4b_encode
+- f4c_decode_the_message
+- f5_sword_shield_spell
+- dwarf_on_a_goat
 
 Diego:
-f6_combat_system,
-f7_potion_challenge,
-f8_final_battle,
-wizard_raccoon
+- f6_combat_system
+- f7_potion_challenge
+- f8_final_battle
+- wizard_raccoon
 
 Damian:
 
