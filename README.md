@@ -12,19 +12,25 @@ Our project is a choose-your-own adventure game where each decision progresses t
 ## The files
 project.py — what main() does, and what each of your functions is for.
 
-- The main() function asks the user what character they want to play with in the game, and the story proceeds from there. Depending which character they pick, the main() function will call the functions of the chosen story.<br>
-- The f3_guess_the_code function is designed to have the user guess the answer to a riddle. The riddle is the secret word that the user has five chances to guess or else the loop breaks. If the user guesses correctly, the story progresses.<br>
-- The f4a_shift_letter function shifts a lowercase letter forward in the alphabet by a specified number of positions. If the character is not a lowercase letter, it is returned unchanged.<br>
-- The f4b_encode function loops through every character in a message and shifts each letter forward by a specified number of positions using the 4a_shift_letter function to encode a message. The function converts the message to lowercase before encoding and non-letter characters remain unchanged.<br>
-- The f4c_decode_the_message function uses the f4b_encode function with a negative shift to reverse the original encoding. It shifts every letter backwards in the alphabet by a specified number of positions.<br>
-- The f5_sword_shield_spell function is designed to have the user play a rock/paper/scissors style game against an opponent that randomly chooses one of the three moves. The function compares the user's move with the opponents and returns the result of the game.<br>
-- The dwarf_on_a_goat function controls the dwarf's storyline. If the user selects the dwarf as their player, The main() function calls this function to begin the dwarf's adventure.<br>
+- The main() function asks the user what character they want to play with in the game, and the story proceeds from there. Depending which character they pick, the main() function will call the functions of the chosen story.
+- The f3_guess_the_code function is designed to have the user guess the answer to a riddle. The riddle is the secret word that the user has five chances to guess or else the loop breaks. If the user guesses correctly, the story progresses.
+- The f4a_shift_letter function shifts a lowercase letter forward in the alphabet by a specified number of positions. If the character is not a lowercase letter, it is returned unchanged.
+- The f4b_encode function loops through every character in a message and shifts each letter forward by a specified number of positions using the 4a_shift_letter function to encode a message. The function converts the message to lowercase before encoding and non-letter characters remain unchanged.
+- The f4c_decode_the_message function uses the f4b_encode function with a negative shift to reverse the original encoding. It shifts every letter backwards in the alphabet by a specified number of positions.
+- The f5_sword_shield_spell function is designed to have the user play a rock/paper/scissors style game against an opponent that randomly chooses one of the three moves. The function compares the user's move with the opponents and returns the result of the game.
+- The dwarf_on_a_goat function controls the dwarf's storyline. If the user selects the dwarf as their player, The main() function calls this function to begin the dwarf's adventure.
 - f6_combat_system
 - f7_potion_challenge
 - f8_final_battle
 - wizard_raccoon
 
 test_project.py — what each test checks.
+
+- The test_f3_guess_the_code asserts that correctly guessing the secret word will return True.
+- The test_f4a_shift_letter asserts that the shift correctly traverses the alphabet in both directions.
+- The test_f4b_encode asserts that the loop correctly runs through each character and traverses the alphabet in both directions.
+- The test_f4c_decode_the_message asserts that the loop correctly reverses the encode function using a negative shift and traverses the alphabet in both directions.
+- The test_f5_Sword_shield_spell asserts that all three player moves returns an expected outcome and the function doesn't return an unexpected value. 
 
 requirements.txt — which libraries, and why you need them.
 
