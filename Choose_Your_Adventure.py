@@ -52,7 +52,55 @@ def f5_decode_the_message(message, shift):
     reverse the original encoding."""
     result = ""
     result = f4b_encode(message, (shift * -1))
-    return result    
+    return result 
+
+def dwarf_on_a_goat():
+    """This function controls the Dwarf's storyline."""
+    print()
+    print("Excellent choice! The dwarf riding a goat is a steadfast and reliable hero who will serve you well\non your journey.")
+    print("Your story begins on a lonely mountain trail, winding through the trees, the scent of adventure in\nthe air.")
+    print("Around a sharp corner, you come across a fork in the path. To the left, you see a wide, open valley. To the right, the path continues deeper into the forest.")
+    print()
+    choice_1 = input("Type '1' to turn left into the valley, or type '2' to turn right into the forest.")
+    while choice_1 not in ["1", "2"]:
+        print()
+        print("Invalid choice. Please try again")
+        choice_1 = input("Type '1' to turn left or '2' to turn right")
+    if choice_1 == "1":
+        print()
+        print("You ride down into the valley, your goat easily traversing the rocky terrain. Tall grass grows on\neither side of the path, swaying and rustling in the breeze.")
+        print("You continue for some time until suddenly, a goblin leaps out from the tall grass and blocks your\npath. In one hand, it holds a short but deadly-looking sword, and in the other, a scroll of tattered yellow parchment.")
+        print()
+        print("The goblin snarls, 'stop! you may go no further until you have answered my riddle. Answer correctly, and I will give you this map that leads to untold treasures. Answer incorrectly, and you will become acquainted with my sword. You have five guesses'.")
+        guess = input("My riddle is this: What has a bed but never sleeps, can run but never walks, and has a mouth\nbut never talks?")
+        if not f3_guess_the_code(guess):
+            print("The goblin lunges at you and pierces your side with its sword. You fall from your mount and\neverything goes black.")
+            print("GAME OVER")  
+            print("ENDING: Death by Goblin Sword.") 
+        else:
+            print()
+            print("You examine the map. It leads out of the meadow path and towards a rocky cliff.")
+            print("You reach the base of the cliff. A secret message is carved into the stone.")
+            print()
+            inscription = "xs stir xli zeypx, orsgo xamgi amxl csyv pijx lerh xlir almwtiv xli wigvix asvh"
+            print(f"The inscription reads:\n{inscription}")
+            print("You realize each letter in the message is shifted, and if you guess the shift you can decode the\nsecret.")
+            print()
+            print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
+            decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
+            guess = int(input("Enter the shift to decode the message."))
+            result = f5_decode_the_message(inscription, guess)
+            while result != decoded:
+                print(result)
+                guess = int(input("Hmm, that doesn't make sense. Try another shift."))
+                print()
+                result = f5_decode_the_message(inscription, guess)
+            print()
+            print(f"The message reads '{decoded}'.")
+            print("Aha! You follow the instructions and whisper 'river' to the door.")
+            print("The stone door opens with a loud rumble. Inside you find a mountain of gold and jewels.")
+            print("The treasure is yours! You have completed the dwarf's adventure.")
+            print("ENDING: Untold Riches.")       
 
 def f6_combat_system():
     '''
@@ -313,73 +361,27 @@ def wizard_raccoon():
     print()
     print("CONGRATULATIONS!!")
     print("You completed the Wizard Raccoon's adventure!")
-    print("ENDING: THE GUARDIAN OF THE FOREST.")    
+    print("ENDING: THE GUARDIAN OF THE FOREST.")
+
+def main():
+    choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")
+    while choice_0 not in ["1", "2", "3"]:
+        print("Invalid choice. Please try again.")
+        choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")  
+    if choice_0 == "1":
+        print()
+        dwarf_on_a_goat()
+
+    elif choice_0 == "2":
+        print()
+        wizard_raccoon()
+
+    elif choice_0 == "3":
+        print()
+        print("You have chosen the frog.")
 
 # Start of game    
 print("Hello and welcome to this choose your own adventure game!\nIn this game, every decision you make will affect how your story ends, so choose wisely...")
 print()
 print("Your first decision is the most important. You must choose your character to start the journey.")
-choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon,\nor type '3' to select the frog.")
-
-while choice_0 not in ["1", "2", "3"]:
-    print("Invalid choice. Please try again.")
-    choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")  
-
-if choice_0 == "1":
-    print()
-    print("Excellent choice! The dwarf riding a goat is a steadfast and reliable hero who will serve you well\non your journey.")
-    print("Your story begins on a lonely mountain trail, winding through the trees, the scent of adventure in\nthe air.")
-    print("Around a sharp corner, you come across a fork in the path. To the left, you see a wide, open valley. To the right, the path continues deeper into the forest.")
-    print()
-    choice_1 = input("Type '1' to turn left into the valley, or type '2' to turn right into the forest.")
-    while choice_1 not in ["1", "2"]:
-        print()
-        print("Invalid choice. Please try again")
-        choice_1 = input("Type '1' to turn left or '2' to turn right")
-    if choice_1 == "1":
-        print()
-        print("You ride down into the valley, your goat easily traversing the rocky terrain. Tall grass grows on\neither side of the path, swaying and rustling in the breeze.")
-        print("You continue for some time until suddenly, a goblin leaps out from the tall grass and blocks your\npath. In one hand, it holds a short but deadly-looking sword, and in the other, a scroll of tattered yellow parchment.")
-        print()
-        print("The goblin snarls, 'stop! you may go no further until you have answered my riddle. Answer correctly, and I will give you this map that leads to untold treasures. Answer incorrectly, and you will become acquainted with my sword. You have five guesses'.")
-        guess = input("My riddle is this: What has a bed but never sleeps, can run but never walks, and has a mouth\nbut never talks?")
-        if not f3_guess_the_code(guess):
-            print("The goblin lunges at you and pierces your side with its sword. You fall from your mount and\neverything goes black.")
-            print("GAME OVER")  
-            print("ENDING: Death by Goblin Sword.") 
-        else:
-           print()
-           print("You examine the map. It leads out of the meadow path and towards a rocky cliff.")
-           print("You reach the base of the cliff. A secret message is carved into the stone.")
-           print()
-           inscription = "xs stir xli zeypx, orsgo xamgi amxl csyv pijx lerh xlir almwtiv xli wigvix asvh"
-           print(f"The inscription reads:\n{inscription}")
-           print("You realize each letter in the message is shifted, and if you guess the shift you can decode the\nsecret.")
-           print()
-           print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
-           decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
-           guess = int(input("Enter the shift to decode the message."))
-           result = f5_decode_the_message(inscription, guess)
-           while result != decoded:
-               print(result)
-               guess = int(input("Hmm, that doesn't make sense. Try another shift."))
-               print()
-               result = f5_decode_the_message(inscription, guess)
-           print()
-           print(f"The message reads '{decoded}'.")
-           print("Aha! You follow the instructions and whisper 'river' to the door.")
-           print("The stone door opens with a loud rumble. Inside you find a mountain of gold and jewels.")
-           print("The treasure is yours! You have completed the dwarf's adventure.")
-           print("ENDING: Untold Riches.")
-
-    elif choice_1 == "2":
-        print()
-        print("You ride deeper into the forest, your goat's hooves clopping merrily on the stones.")
-
-elif choice_0 == "2":
-    print()
-    wizard_raccoon()
-
-elif choice_0 == "3":
-    print()
-    print("You have chosen the frog.")
+main()
