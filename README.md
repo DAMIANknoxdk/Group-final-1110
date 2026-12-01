@@ -6,9 +6,11 @@
 
 ## Description
 What the project does, and for whom. Several paragraphs.
+Our project is a choose-your-own adventure game where each decision progresses the story in a different direction. You start by choosing your character. There is a dwarf riding a goat, a wizard raccoon, and a frog to choose from. Each character has their own story with minigames to play and different endings depending on how the user interacts with the code. 
 
 ## The files
 project.py — what main() does, and what each of your functions is for.
+The main() function asks the user what character they want to play with in the game, and the story proceeds from there. Depending which character they pick, the main() function will call the functions of the chosen story.
 test_project.py — what each test checks.
 requirements.txt — which libraries, and why you need them.
 data/ — what is in it and where it came from.
@@ -31,16 +33,16 @@ What it does not handle yet. Saying so scores better than staying quiet about it
 ## Individual contributions: Name — which functions they wrote.
 
 Frances:
-f3_guess_the_code
-f4a_shift_letter
-f4b_encode
-f5_decode_the_message
+f3_guess_the_code,
+f4a_shift_letter,
+f4b_encode,
+f5_decode_the_message,
 dwarf_on_a_goat
 
 Diego:
-f6_combat_system
-f7_potion_challenge
-f8_final_battle
+f6_combat_system,
+f7_potion_challenge,
+f8_final_battle,
 wizard_raccoon
 
 Damian:
