@@ -13,7 +13,7 @@ def f3_guess_the_code(word):
     '''
     count = 0
     code = "river" 
-    while word != code:
+    while word.lower != code:
         count += 1
         print("The goblin laughs, 'wrong! haha try again you fool!'")
         word = input()
