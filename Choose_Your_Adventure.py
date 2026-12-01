@@ -46,13 +46,31 @@ def f4b_encode(message, shift):
         result = result + f4a_shift_letter(digit, shift)
     return result    
 
-def f5_decode_the_message(message, shift):
+def f4c_decode_the_message(message, shift):
     """Decodes an encoded message by shifting each letter backwards in the alphabet by a 
     specified number of positions. Uses the encoding function with a negative shift to
     reverse the original encoding."""
     result = ""
     result = f4b_encode(message, (shift * -1))
     return result 
+
+def f5_sword_shield_spell(move):
+    """Determines the outcome of a game of sword, shield or spell where the opponent randomly chooses one of the three moves. 
+    The function compares the player's move with the opponent's move and returns the result of the game.
+    Returns 'win' if the player wins, 'lose' if the player loses, and 'draw' if it's a draw."""
+    opponent_move = random.choice(["sword", "shield", "spell"])
+    print(f"The bandit chose: {opponent_move}")
+    if move == opponent_move:
+        return "draw"
+    elif move == "sword" and opponent_move == "spell":
+        return "win"
+    elif move == "spell" and opponent_move == "shield":
+        return "win"
+    elif move == "shield" and opponent_move == "sword":
+        return "win"
+    else:
+        return "lose"
+    
 
 def dwarf_on_a_goat():
     """This function controls the Dwarf's storyline."""
@@ -89,18 +107,51 @@ def dwarf_on_a_goat():
             print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
             decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
             guess = int(input("Enter the shift to decode the message."))
-            result = f5_decode_the_message(inscription, guess)
+            result = f4c_decode_the_message(inscription, guess)
             while result != decoded:
                 print(result)
                 guess = int(input("Hmm, that doesn't make sense. Try another shift."))
                 print()
-                result = f5_decode_the_message(inscription, guess)
+                result = f4c_decode_the_message(inscription, guess)
             print()
             print(f"The message reads '{decoded}'.")
             print("Aha! You follow the instructions and whisper 'river' to the door.")
             print("The stone door opens with a loud rumble. Inside you find a mountain of gold and jewels.")
             print("The treasure is yours! You have completed the dwarf's adventure.")
             print("ENDING: Untold Riches.")       
+    if choice_1 == "2":
+        print()
+        print("You ride deeper into the forest, your goat's hooves clopping merrily on the stones.")
+        print("After some time, you come to a bridge that spans a deep ravine.")
+        print("You start to cross the bridge when bandits leap out from either side and trap you in the middle of the bridge.")
+        print()
+        print("The bandit's leader shouts 'stop! You must beat us in a game of sword, shield, or spell in order to pass.")
+        print("Otherwise we will throw you into the ravine")
+        print()
+        print("The game is simple: sword beats spell, spell beats shield, and shield beats sword.")
+        move = input("Choose your move: sword, shield, or spell.")
+        while True:
+            while move not in ["sword", "shield", "spell"]:
+                print("Invalid choice. Please try again.")
+                move = input("Choose your move: sword, shield, or spell.")
+            result = f5_sword_shield_spell(move)
+            if result == "win":
+                print()
+                print("You win! The bandit leader passes you a sack of gold for your troubles and steps aside to let you pass.")
+                print("You accept the gold and continue on the path to the next town where you can spend your riches as you desire.")
+                print("ENDING: Gold and GLory.")
+                break
+            elif result == "draw":
+                print()
+                print("It's a draw! The bandit leader laughs 'we must try again!'")
+                move = input("Choose your move: sword, shield, or spell.")
+            elif result == "lose":
+                print()
+                print("You lose! The bandit leader laughs 'you are no match for us!'")
+                print("The bandits steal your goat and throw you into the ravine.")
+                print("GAME OVER")
+                print("ENDING: Death by Bandits.")
+                break
 
 def f6_combat_system():
     '''
