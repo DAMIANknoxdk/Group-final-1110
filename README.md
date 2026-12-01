@@ -19,10 +19,10 @@ project.py — what main() does, and what each of your functions is for.
 - The f4c_decode_the_message function uses the f4b_encode function with a negative shift to reverse the original encoding. It shifts every letter backwards in the alphabet by a specified number of positions.
 - The f5_sword_shield_spell function is designed to have the user play a rock/paper/scissors style game against an opponent that randomly chooses one of the three moves. The function compares the user's move with the opponents and returns the result of the game.
 - The dwarf_on_a_goat function controls the dwarf's storyline. If the user selects the dwarf as their player, The main() function calls this function to begin the dwarf's adventure.
-- f6_combat_system
-- f7_potion_challenge
-- f8_final_battle
-- wizard_raccoon
+- f6_combat_system function allows the Wizard Raccoon to fight the Magical Guardian using a rock-paper-scissors style combat system with three different elemental attacks.
+- f7_potion_challenge function challenges the user to mix three magical ingredients in the correct order to create a potion, with a limited number of attempts.
+- f8_final_battle function creates a turn-based battle against the Dark Wizard, where the player can use different spells, healing, shields, and buffs to defeat the enemy.
+- wizard_raccoon function controls the Wizard Raccoon's entire storyline, connecting all challenges and determining wheter the player wins or loses the adventure.
 
 test_project.py — what each test checks.
 
