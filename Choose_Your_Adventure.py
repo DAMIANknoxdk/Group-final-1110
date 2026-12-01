@@ -71,7 +71,6 @@ def f5_sword_shield_spell(move):
     else:
         return "lose"
     
-
 def dwarf_on_a_goat():
     """This function controls the Dwarf's storyline."""
     print()
