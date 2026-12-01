@@ -26,7 +26,9 @@ def f3_guess_the_code(word):
         print("The goblin grins evilly, 'I suppose you are not as impotent as I thought. Here is the map,\nas promised.' It passes you the aged scroll and dissapears silently into the tall grass.")   
         return True
 
-def f4a_shift_letter(letter, shift):
+def f4_shift_letter(letter, shift):
+    """Shifts a lowercase letter forward in the alphabet by a specified number of positions. IF
+    the character is not a lowercase letter, it is returned unchanged."""
     alphabet = "abcdefghijklmnopqrstuvwxyz"
     if letter not in alphabet:
         return letter
@@ -36,24 +38,27 @@ def f4a_shift_letter(letter, shift):
         letter = alphabet[letter]
         return letter
 
-def f4b_encode(message, shift):
+def f5_encode(message, shift):
+    """Encodes a message by shifting each lowercase letter forward in the alphabet by a
+    specified number of positions. Converts the message to lowercase before encoding.
+    Non-letter characters remain unchanged."""
     result = ""
     for digit in message.lower():
-        result = result + f4a_shift_letter(digit, shift)
+        result = result + f4_shift_letter(digit, shift)
     return result    
 
-def f4c_decode_the_message(message, shift):
+def f6_decode_the_message(message, shift):
+    """Decodes an encoded message by shifting each letter backwards in the alphabet by a 
+    specified number of positions. Uses the encoding function with a negative shift to
+    reverse the original encoding."""
     result = ""
-    result = f4b_encode(message, (shift * -1))
+    result = f5_encode(message, (shift * -1))
     return result    
 
-def f5_the_maze():
-    f = 5
-
-def f6_combat_system():
+def f7_combat_system():
     g = 6
 
-def f7_potion_challenge():
+def f8_potion_challenge():
     h = 7
 
 # Start of game    
@@ -99,11 +104,11 @@ if choice_0 == "1":
            print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
            decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
            guess = int(input("Enter the shift to decode the message."))
-           result = f4c_decode_the_message(inscription, guess)
+           result = f6_decode_the_message(inscription, guess)
            while result != decoded:
                print(result)
                guess = int(input("Hmm, that doesn't make sense. Try another shift."))
-               result = f4c_decode_the_message(inscription, guess)
+               result = f6_decode_the_message(inscription, guess)
            print("Aha! You follow the instructions and whisper 'river' to the door.")
 
     elif choice_1 == "2":
