@@ -412,6 +412,15 @@ def wizard_raccoon():
     print("CONGRATULATIONS!!")
     print("You completed the Wizard Raccoon's adventure!")
     print("ENDING: THE GUARDIAN OF THE FOREST.")
+    
+def frog():
+    """this function controls the Frogs storyline"""
+    print()
+    print("You have chosen the Frog! Although this character may seem mundaine a heroing journey awaits!")
+    print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deeo In the water\na faint purple glow catches you attention")
+    print("Do you wish to follow the glow or end your story now?")
+          
+
 
 def main():
     choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")
