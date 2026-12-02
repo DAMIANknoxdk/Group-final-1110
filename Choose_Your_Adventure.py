@@ -70,7 +70,7 @@ def f5_sword_shield_spell(move):
         return "win"
     else:
         return "lose"
-def f    
+
 def dwarf_on_a_goat():
     """This function controls the Dwarf's storyline."""
     print()
@@ -413,6 +413,29 @@ def wizard_raccoon():
     print("You completed the Wizard Raccoon's adventure!")
     print("ENDING: THE GUARDIAN OF THE FOREST.")
     
+def f9_random_attack(attacker_power,attacker_armor, defender_power, defender_armor):
+    damage = attacker_power - defender armor
+    if damage < 0:
+        damage = 0
+    return damage
+    attacker_power = random.randint(6, 15)
+    attacker_armor = 10    
+    defender_power = random.randint(1, 8)
+    defender_armor = 8
+    print("You enter the temple and immediately see an adversary, although you are larger you can tell this\n salamander knight has the potential to cause you great harm.")
+   
+    attacker_power = attack(attacker_power, attacker_armor, defender_power, defender_armor)
+    print(f"You deal{attacker_power}damage! Will it be enough?")
+    
+    defender_power = attack(attacker_power, attacker_armor, defender_power, defender_armor)
+    print(f"The Salamander Knight deals{denfender_power}damage!")
+    if attacker_power > denfender_armor:
+        print("You have defeated the Salamander Knight!")
+    elif denfender_power > attacker_armor:
+        print("You have been SLAIN the salamanders WIN!")
+        
+
+
 def frog():
     """this function controls the frogs storyline"""
     print()
