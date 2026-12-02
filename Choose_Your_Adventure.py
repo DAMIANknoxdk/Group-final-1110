@@ -414,25 +414,29 @@ def wizard_raccoon():
     print("ENDING: THE GUARDIAN OF THE FOREST.")
     
 def f9_random_attack(attacker_power,attacker_armor, defender_power, defender_armor):
-    damage = attacker_power - defender armor
+    """This function sets the frog and Salamander knights armor and uses a randomizer to set how much damage they do"""
+    damage = attacker_power - defender_armor
     if damage < 0:
         damage = 0
     return damage
+def f10_salamander_knight_battle():
     attacker_power = random.randint(6, 15)
     attacker_armor = 10    
-    defender_power = random.randint(1, 8)
+    defender_power = random.randint(1, 10)
     defender_armor = 8
     print("You enter the temple and immediately see an adversary, although you are larger you can tell this\n salamander knight has the potential to cause you great harm.")
    
-    attacker_power = attack(attacker_power, attacker_armor, defender_power, defender_armor)
-    print(f"You deal{attacker_power}damage! Will it be enough?")
+    frog_damage = f9_random_attack(attacker_power, attacker_armor, defender_power, defender_armor)
+    print(f"You deal {frog_damage} damage! Will it be enough?")
     
-    defender_power = attack(attacker_power, attacker_armor, defender_power, defender_armor)
-    print(f"The Salamander Knight deals{denfender_power}damage!")
-    if attacker_power > denfender_armor:
+    salamander_damage = f9_random_attack(attacker_power, attacker_armor, defender_power, defender_armor)
+    print(f"The Salamander Knight deals {salamander_damage} damage!")
+    if frog_damage > salamander_damage:
         print("You have defeated the Salamander Knight!")
-    elif denfender_power > attacker_armor:
+    elif salamander_damage > frog_damage:
         print("You have been SLAIN the salamanders WIN!")
+    else:
+        print("Its a draw!")
         
 
 
