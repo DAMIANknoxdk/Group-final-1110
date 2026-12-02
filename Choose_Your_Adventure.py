@@ -414,14 +414,24 @@ def wizard_raccoon():
     print("ENDING: THE GUARDIAN OF THE FOREST.")
     
 def frog():
-    """this function controls the Frogs storyline"""
+    """this function controls the frogs storyline"""
     print()
-    print("You have chosen the Frog! Although this character may seem mundaine a heroing journey awaits!")
-    print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deeo In the water\na faint purple glow catches you attention")
+    print("You have chosen the Frog! Although this character may seem mundane a heroic journey awaits!")
+    print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deep in the water\na faint purple glow catches you attention")
     print("Do you wish to follow the glow or end your story now?")
+          choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
+          while choice_1 not in ["1", "2"]:
+              
+              print()
+              print("Invalid choice. Please try again")
+          if choice_1 == "1":
+              print("It seems curiosity has gotten the best of you. With one mighty leap you hop to the water.")
+              print("As your eyes breach the water, you get a closer look at this orb, a sense of dread fills your\n chest and you immeadiately regret your descion")
+              print(
+                    
+           elif choice_1 == "2": 
+              print("You are found by a princess who transforms you into a man with a kiss. The two of you live happily ever after.") 
           
-
-
 def main():
     choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")
     while choice_0 not in ["1", "2", "3"]:
@@ -437,7 +447,7 @@ def main():
 
     elif choice_0 == "3":
         print()
-        print("You have chosen the frog.")
+        frog()
 
 # Start of game    
 print("Hello and welcome to this choose your own adventure game!\nIn this game, every decision you make will affect how your story ends, so choose wisely...")
