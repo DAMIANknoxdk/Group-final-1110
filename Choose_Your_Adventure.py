@@ -70,7 +70,7 @@ def f5_sword_shield_spell(move):
         return "win"
     else:
         return "lose"
-    
+def f    
 def dwarf_on_a_goat():
     """This function controls the Dwarf's storyline."""
     print()
@@ -416,8 +416,8 @@ def wizard_raccoon():
 def frog():
     """this function controls the frogs storyline"""
     print()
-    print("You have chosen the Frog! Although this character may seem mundane a heroic journey awaits!")
-    print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deep in the water\na faint purple glow catches you attention")
+    print("You have chosen the Frog! Although this character may seem mundane, a heroic journey awaits!")
+    print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deep in the water\na faint purple glow catches your attention")
     print("Do you wish to follow the glow or end your story now?")
           choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
           while choice_1 not in ["1", "2"]:
@@ -426,8 +426,11 @@ def frog():
               print("Invalid choice. Please try again")
           if choice_1 == "1":
               print("It seems curiosity has gotten the best of you. With one mighty leap you hop to the water.")
-              print("As your eyes breach the water, you get a closer look at this orb, a sense of dread fills your\n chest and you immeadiately regret your descion")
-              print(
+              print("As your eyes breach the water, you get a closer look at this glow, a sense of dread fills your\n chest and you immeadiately regret your descion")
+              print("The glow is coming from the entrance of an underwater temple.. The temple of.. THE SALAMANDER!?!?")
+              print("You must enter the temple for the sake of the tadpoles lost to these beasts.")
+              
+              
                     
            elif choice_1 == "2": 
               print("You are found by a princess who transforms you into a man with a kiss. The two of you live happily ever after.") 
