@@ -35,12 +35,19 @@ def test_f5_Sword_shield_spell():
 def test_dwarf_on_a_goat():
 
 def test_f6_combat_system():
+  assert f6_combat_system() == True
+  assert f6_combat_system() == False
 
 def test_f7_potion_challenge():
+  assert f7_potion_challenge() == True
+  assert f7_potion_challenge() == False
 
-def test_f8_final_battle():
+def test_f8_final_battle_wr():
+  assert f8_final_battle_wr() == True
+  assert f8_final_battle_wr() == False
 
 def test_wizard_raccoon():
+  assert wizard_raccoon() == None
 
 
 
