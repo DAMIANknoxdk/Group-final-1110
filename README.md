@@ -30,7 +30,11 @@ test_project.py — what each test checks.
 - The test_f4a_shift_letter asserts that the shift correctly traverses the alphabet in both directions.
 - The test_f4b_encode asserts that the loop correctly runs through each character and traverses the alphabet in both directions.
 - The test_f4c_decode_the_message asserts that the loop correctly reverses the encode function using a negative shift and traverses the alphabet in both directions.
-- The test_f5_Sword_shield_spell asserts that all three player moves returns an expected outcome and the function doesn't return an unexpected value. 
+- The test_f5_Sword_shield_spell asserts that all three player moves returns an expected outcome and the function doesn't return an unexpected value.
+- The test_f6_combat_system asserts that the Magical Guardian challenge returns either True or False, depending on wheter the player wins or loses.
+- The test_f7_potion_challenge asserts that the potion challenge returns either True or False, depending on whether the player correctly chooses the ingredients.
+- The test_f8_final_battle_wr asserts the final battle returns either True or False, depending on wheter the player defeats the Dark Wizard or loses.
+- The test_wizard_raccoon asserts that the main Wizard Raccoon storyline function returns None.
 
 requirements.txt — which libraries, and why you need them.
 
