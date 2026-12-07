@@ -78,6 +78,6 @@ Diego:
 Damian:
 - frog
 - f9_random_attack
-- f10
+- f10_salamander_knight_battle
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
