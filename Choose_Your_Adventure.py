@@ -464,7 +464,11 @@ def frog():
                     
            elif choice_1 == "2": 
               print("You are found by a princess who transforms you into a man with a kiss. The two of you live happily ever after.") 
-               
+
+          if f10_salamander_knight_battle() == False:
+              print()
+              print("YOU DIED")
+              
           if f10_salamander_knight_battle() == True:
               print()
               print("You have proven great strength with this vitory! Well done noble Frog your ancestors would be\n proud!") 
@@ -472,7 +476,9 @@ def frog():
               print("At the end of the hall you spot the salamander king, he was once an unruly tyrant of\n the ponds inhabitants feared by all.")
               print("But he's been withered by the grips of time, you observe short, shallow breaths bubble from\n his lungs and think to yourself, why would an amphibian without gills have an underwater palace?")
               print("Neverless you advance with a knot in your chest and fists in balls.")
-              print("
+              print("Since the king is old and decrepit you agree to play a game of rock, paper, scissors.. For eachother lives...")
+
+
 def main():
     choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")
     while choice_0 not in ["1", "2", "3"]:
