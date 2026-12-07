@@ -50,8 +50,8 @@ def test_wizard_raccoon():
   assert wizard_raccoon() == None
 
 def test_f9_random_attack():
-  assert f9_random_attack() == True
-  assert f9_random_attack() == False
+  assert f9_random_attack(12, 10, 8, 6) == 6
+  assert f9_random_attack(6, 10, 8, 6) == 0
 
 def test_salamander_knight_battle():
   
