@@ -49,5 +49,12 @@ def test_f8_final_battle_wr():
 def test_wizard_raccoon():
   assert wizard_raccoon() == None
 
+def test_f9_random_attack():
+  assert f9_random_attack() == True
+  assert f9_random_attack() == False
+
+def test_salamander_knight_battle():
+  
+
 
 
