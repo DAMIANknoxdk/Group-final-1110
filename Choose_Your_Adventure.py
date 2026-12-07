@@ -420,6 +420,7 @@ def f9_random_attack(attacker_power,attacker_armor, defender_power, defender_arm
         damage = 0
     return damage
 def f10_salamander_knight_battle():
+    """This function sets armor levels and attacker power on a scaled randomizer"""
     attacker_power = random.randint(6, 15)
     attacker_armor = 10    
     defender_power = random.randint(1, 10)
