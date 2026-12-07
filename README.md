@@ -35,7 +35,7 @@ test_project.py — what each test checks.
 - The test_f7_potion_challenge asserts that the potion challenge returns either True or False, depending on whether the player correctly chooses the ingredients.
 - The test_f8_final_battle_wr asserts the final battle returns either True or False, depending on wheter the player defeats the Dark Wizard or loses.
 - The test_wizard_raccoon asserts that the main Wizard Raccoon storyline function returns None.
-
+- the test_f9_random_attack tests what happens if 
 requirements.txt — which libraries, and why you need them.
 
 data/ — what is in it and where it came from.
