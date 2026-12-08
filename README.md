@@ -60,7 +60,7 @@ Why a dictionary here, why a list there, what you tried first and abandoned.
 This is the section I read most closely. Explain your reasoning, not just your
 structure.
 
-At first I had tried writing each character's story as a part of the main() function, but this made it very long and difficult to edit and navigate. Instead, we made each character's story into an individual function that is called by the main() function when the user selects their character. This made it much easier to make changes to the individual storylines without altering the entire main() function.
+At first we had tried writing each character's story as a part of the main() function, but this made it very long and difficult to edit and navigate. Instead, we made each character's story into an individual function that is called by the main() function when the user selects their character. This made it much easier to make changes to the individual storylines without altering the entire main() function.
 
 For the guess_the_code function, I used a while loop to give the player multiple chances to guess the correct answer to the goblin's riddle. I also used a counter to keep track of how many incorrect guesses the player had made. I chose this approach because I wanted the player to have five attempts rather than only one. I used return True and return False to communicate whether the player succeeded or failed, which allows the main storyline to decide whether the adventure should continue or end.
 
