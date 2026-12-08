@@ -75,18 +75,18 @@ def dwarf_on_a_goat():
     print("Your story begins on a lonely mountain trail, winding through the trees, the scent of adventure in\nthe air.")
     print("Around a sharp corner, you come across a fork in the path. To the left, you see a wide, open valley. To the right, the path continues deeper into the forest.")
     print()
-    choice_1 = input("Type '1' to turn left into the valley, or type '2' to turn right into the forest.")
+    choice_1 = input("Type '1' to turn left into the valley, or type '2' to turn right into the forest: ")
     while choice_1 not in ["1", "2"]:
         print()
         print("Invalid choice. Please try again")
-        choice_1 = input("Type '1' to turn left or '2' to turn right")
+        choice_1 = input("Type '1' to turn left or '2' to turn right: ")
     if choice_1 == "1":
         print()
         print("You ride down into the valley, your goat easily traversing the rocky terrain. Tall grass grows on\neither side of the path, swaying and rustling in the breeze.")
         print("You continue for some time until suddenly, a goblin leaps out from the tall grass and blocks your\npath. In one hand, it holds a short but deadly-looking sword, and in the other, a scroll of tattered yellow parchment.")
         print()
         print("The goblin snarls, 'stop! you may go no further until you have answered my riddle. Answer correctly, and I will give you this map that leads to untold treasures. Answer incorrectly, and you will become acquainted with my sword. You have five guesses'.")
-        guess = input("My riddle is this: What has a bed but never sleeps, can run but never walks, and has a mouth\nbut never talks?")
+        guess = input("My riddle is this: What has a bed but never sleeps, can run but never walks, and has a mouth\nbut never talks? ")
         if not f3_guess_the_code(guess):
             print("The goblin lunges at you and pierces your side with its sword. You fall from your mount and\neverything goes black.")
             print("GAME OVER")  
@@ -102,11 +102,11 @@ def dwarf_on_a_goat():
             print()
             print("The shift is a number from 1 to 10. Each guess will reveal the decoded message. Keep going until\nthe secret is revealed.")
             decoded = "to open the vault, knock twice with your left hand then whisper the secret word"
-            guess = int(input("Enter the shift to decode the message."))
+            guess = int(input("Enter the shift to decode the message: "))
             result = f4c_decode_the_message(inscription, guess)
             while result != decoded:
                 print(result)
-                guess = int(input("Hmm, that doesn't make sense. Try another shift."))
+                guess = int(input("Hmm, that doesn't make sense. Try another shift: "))
                 print()
                 result = f4c_decode_the_message(inscription, guess)
             print()
@@ -125,11 +125,11 @@ def dwarf_on_a_goat():
         print("Otherwise we will throw you into the ravine")
         print()
         print("The game is simple: sword beats spell, spell beats shield, and shield beats sword.")
-        move = input("Choose your move: sword, shield, or spell.")
+        move = input("Choose your move: sword, shield, or spell: ")
         while True:
             while move not in ["sword", "shield", "spell"]:
                 print("Invalid choice. Please try again.")
-                move = input("Choose your move: sword, shield, or spell.")
+                move = input("Choose your move: sword, shield, or spell: ")
             result = f5_sword_shield_spell(move)
             if result == "win":
                 print()
@@ -140,7 +140,7 @@ def dwarf_on_a_goat():
             elif result == "draw":
                 print()
                 print("It's a draw! The bandit leader laughs 'we must try again!'")
-                move = input("Choose your move: sword, shield, or spell.")
+                move = input("Choose your move: sword, shield, or spell: ")
             elif result == "lose":
                 print()
                 print("You lose! The bandit leader laughs 'you are no match for us!'")
@@ -443,11 +443,11 @@ def f11_death_paper_scissors():
     """This function has the user play rock, paper, scissors against the salamander king, but the salamander\n king can also kill the user instantly."""
     
     while True:
-        frog_choice = input("Choose rock, paper or scissors:").lower().strip()
+        frog_choice = input("Choose rock, paper or scissors: ").lower().strip()
         
         while frog_choice not in ["rock", "paper", "scissors"]:
             print("Invalid choice, please try again.")
-            frog_choice = input("Pick rock, paper, or scissors").lower().strip()
+            frog_choice = input("Pick rock, paper, or scissors: ").lower().strip()
     
         salamander_king = random.choice(["death", "rock", "paper", "scissors"])
 
@@ -487,12 +487,12 @@ def frog():
     print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deep in the water\na faint purple glow catches your attention")
     print("Do you wish to follow the glow or end your story now?")
     
-    choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
+    choice_1 = input("Type '1' to follow the glow, or '2' to end the story now: ")
 
     while choice_1 not in ["1", "2"]:
         print()
         print("Invalid choice. Please try again")
-        choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
+        choice_1 = input("Type '1' to follow the glow, or '2' to end the story now: ")
 
     
     if choice_1 == "2":
@@ -541,10 +541,10 @@ def frog():
 
 
 def main():
-    choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")
+    choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog: ")
     while choice_0 not in ["1", "2", "3"]:
         print("Invalid choice. Please try again.")
-        choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")  
+        choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog: ")  
     if choice_0 == "1":
         print()
         dwarf_on_a_goat()
