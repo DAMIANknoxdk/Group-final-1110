@@ -53,7 +53,11 @@ def test_f9_random_attack():
   assert f9_random_attack(12, 10, 8, 6) == 6
   assert f9_random_attack(6, 10, 8, 6) == 0
 
-def test_salamander_knight_battle():
+def test_f10salamander_knight_battle():
+
+
+
+def test_f11_death_paper_scissors():
   
 
 
