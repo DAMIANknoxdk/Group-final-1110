@@ -441,7 +441,12 @@ def f10_salamander_knight_battle():
     else:
         print("Its a draw!")
         
-def f11
+def f11_death_paper_scissors():
+    """This function"""
+    frog = input(death, paper, scissors).lower()
+    salamander_king = random.choice(death, paper, scissors)
+    
+
 
 def frog():
     """this function controls the frogs storyline"""
@@ -476,7 +481,7 @@ def frog():
               print("At the end of the hall you spot the salamander king, he was once an unruly tyrant of\n the ponds inhabitants feared by all.")
               print("But he's been withered by the grips of time, you observe short, shallow breaths bubble from\n his lungs and think to yourself, why would an amphibian without gills have an underwater palace?")
               print("Neverless you advance with a knot in your chest and fists in balls.")
-              print("Since the king is old and decrepit you agree to play a game of rock, paper, scissors.. For eachother lives...")
+              print("Since the king is old and decrepit you agree to play a game of rock, paper, scissors.. For eachother lives!")
 
 
 def main():
