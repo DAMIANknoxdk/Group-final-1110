@@ -39,6 +39,8 @@ test_project.py — what each test checks.
 - The test_wizard_raccoon asserts that the main Wizard Raccoon storyline function returns None.
 - The test_f9_random_attack tests what happens if the damage is less than the defenders armor or equal to the opponents armor.
 - The test_f10_salamander_knight_battle
+- The test_main function checks whether main exists and is a callable function.
+- The test_dwarf_on_a_goat function checks whether the function finishes and returns None because it does not have a return statement.
 requirements.txt — which libraries, and why you need them.
 
 data/ — what is in it and where it came from.
@@ -56,21 +58,27 @@ pip install -r requirements.txt
 python3 project.py
 
 ## How to run the tests
-pytest test_project.py
+pytest test_Choose_Your_Adventure.py
 
 ## Known limitations
 What it does not handle yet. Saying so scores better than staying quiet about it.
+
+There are some input sensitivities. Some inputs require specific formatting. For example, certain choices must be entered as numbers or exact words. Unexpected inputs may cause problems if they are not properly validated. Some inputs can cause errors if the player enters numbers instead of letters as instructed or vice versa.
+
+There is not currently a system for restarting the entire adventure after a game over. The game also has limited replayability as the available paths and outcomes are predetermined. Players also cannot save their progress and return to the game later as there is not currently any save functionality.
+
+Some of the games rely on Python's RANDOM module. So there are random outcomes. This means players may win or lose based on random chance rather than entirely on their own decisions.
 
 ## Individual contributions: Name — which functions they wrote.
 
 Frances:
 - main()
-- f3_guess_the_code
-- f4a_shift_letter
-- f4b_encode
-- f4c_decode_the_message
-- f5_sword_shield_spell
-- dwarf_on_a_goat
+- f3_guess_the_code()
+- f4a_shift_letter()
+- f4b_encode()
+- f4c_decode_the_message()
+- f5_sword_shield_spell()
+- dwarf_on_a_goat()
 
 Diego:
 - f6_combat_system
@@ -82,5 +90,6 @@ Damian:
 - frog
 - f9_random_attack
 - f10_salamander_knight_battle
+  
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
