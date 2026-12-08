@@ -23,8 +23,8 @@ project.py — what main() does, and what each of your functions is for.
 - f7_potion_challenge function challenges the user to mix three magical ingredients in the correct order to create a potion, with a limited number of attempts.
 - f8_final_battle function creates a turn-based battle against the Dark Wizard, where the player can use different spells, healing, shields, and buffs to defeat the enemy.
 - wizard_raccoon function controls the Wizard Raccoon's entire storyline, connecting all challenges and determining wheter the player wins or loses the adventure.
--f9_random_attack function randomizes attack values within a given range for the proceeding function.
--f10_salamander_knight_battle this function has the user deal a random amount of damage to the adversary, and the adversary to do the same, resulting in win, defeat or draw.
+- f9_random_attack function randomizes attack values within a given range for the proceeding function.
+- f10_salamander_knight_battle this function has the user deal a random amount of damage to the adversary, and the adversary to do the same, resulting in win, defeat or draw.
 
 test_project.py — what each test checks.
 
