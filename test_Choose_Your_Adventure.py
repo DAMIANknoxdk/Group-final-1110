@@ -1,6 +1,7 @@
 import random
 
 def test_main():
+  assert callable(main) == True
 
 def test_f3_guess_the_code():
   assert f3_guess_the_code("river") == True
@@ -33,6 +34,7 @@ def test_f5_Sword_shield_spell():
   assert f5_sword_shield_spell("spell") in ["win", "lose", "draw"]
 
 def test_dwarf_on_a_goat():
+  assert dwarf_on_a_goat() == None
 
 def test_f6_combat_system():
   assert f6_combat_system() == True
