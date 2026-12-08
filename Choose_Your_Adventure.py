@@ -430,7 +430,7 @@ def f10_salamander_knight_battle():
     frog_damage = f9_random_attack(attacker_power, attacker_armor, defender_power, defender_armor)
     print(f"You deal {frog_damage} damage! Will it be enough?")
     
-    salamander_damage = f9_random_attack(attacker_power, attacker_armor, defender_power, defender_armor)
+    salamander_damage = f9_random_attack(defender_power, defender_armor, attacker_power, attacker_armor)
     print(f"The Salamander Knight deals {salamander_damage} damage!")
     if frog_damage > salamander_damage:
         print("You have defeated the Salamander Knight!")
@@ -453,6 +453,7 @@ def f11_death_paper_scissors():
         
     elif frog == salamander_king:
         print("It's a tie!")
+        while f11_death_paper_scissors == 
 
     elif salamander_king == "death":
         print("The Salamander king uses wisdom and kills you with a single look")
