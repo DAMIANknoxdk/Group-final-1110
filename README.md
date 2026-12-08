@@ -44,7 +44,8 @@ test_project.py — what each test checks.
 - The test_f8_final_battle_wr asserts the final battle returns either True or False, depending on wheter the player defeats the Dark Wizard or loses.
 - The test_wizard_raccoon asserts that the main Wizard Raccoon storyline function returns None.
 - The test_f9_random_attack tests what happens if the damage is less than the defenders armor or equal to the opponents armor.
-- The test_f10_salamander_knight_battle
+- The test_f10_salamander_knight_battle the test checks whether or not the function outputs a reasonable outcome.
+- The text_f11_death_paper_scissors the test checks whether or not the function outputs a reasonable outcome.
 - The test_main function checks whether main exists and is a callable function.
 - The test_dwarf_on_a_goat function checks whether the function finishes and returns None because it does not have a return statement.
 requirements.txt — which libraries, and why you need them.
