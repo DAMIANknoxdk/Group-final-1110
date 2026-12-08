@@ -483,6 +483,7 @@ def frog():
               
               print()
               print("Invalid choice. Please try again")
+              choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
           if choice_1 == "1":
               print("It seems curiosity has gotten the best of you. With one mighty leap you hop to the water.")
               print("As your eyes breach the water, you get a closer look at this glow, a sense of dread fills your\n chest and you immeadiately regret your descion")
@@ -493,7 +494,7 @@ def frog():
                     
            elif choice_1 == "2": 
               print("You are found by a princess who transforms you into a man with a kiss. The two of you live happily ever after.") 
-
+              return
           if f10_salamander_knight_battle() == False:
               print()
               print("YOU DIED")
