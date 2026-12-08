@@ -1,7 +1,7 @@
 # Choose Your Own Adventure Python Game
 
 #### Interactive app: https://choose-your-adventure-python-game.ai.studio
-#### Team: Frances, Damian, Diego — COMP 1110, Fall 2026
+#### Team: Frances Tait, Damian Knox, Diego Jose Ferreira Scotti — COMP 1110, Fall 2026
 #### Repository: https://github.com/DAMIANknoxdk/Group-final-1110/blob/main/Choose_Your_Adventure.py
 
 ## Description
