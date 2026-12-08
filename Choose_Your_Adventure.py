@@ -443,8 +443,32 @@ def f10_salamander_knight_battle():
         
 def f11_death_paper_scissors():
     """This function"""
-    frog = input(death, paper, scissors).lower()
-    salamander_king = random.choice(death, paper, scissors)
+    frog = input("Pick rock, paper, or scissors").lower()
+    salamander_king = random.choice(["death", "rock", "paper", "scissors"])
+
+    print ("You chose:", frog)
+    print("Salamander king chose:", salamander_king) 
+    if frog not in ["rock", "paper", "scissors"]:
+        print("Invalid choice, try again")
+        
+    elif frog == salamander_king:
+        print("It's a tie!")
+
+    elif salamander_king == "death":
+        print("The Salamander king uses wisdom and kills you with a single look")
+
+    elif (
+        (frog == "rock" and salamander_king == "scissors") or
+         (frog == "paper" and salamander_king == "rock") or
+         (frog == "scissors" and salamander_king == "paper")
+    ):
+
+             print("You have defeated the Salamander King and avenged the lost tadpoles!")
+
+    else:
+        print("This was the most exhilarating thing of your life, and it has resulted in your demise.\n YOU DIED")
+
+      
     
 
 
