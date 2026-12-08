@@ -2,7 +2,7 @@
 
 #### Interactive app: https://choose-your-adventure-python-game.ai.studio
 #### Team: Frances, Damian, Diego — COMP 1110, Fall 2026
-#### Repository: <GitHub URL>
+#### Repository: https://github.com/DAMIANknoxdk/Group-final-1110/blob/main/Choose_Your_Adventure.py
 
 ## Description
 What the project does, and for whom. Several paragraphs.
