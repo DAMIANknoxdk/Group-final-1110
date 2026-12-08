@@ -59,7 +59,6 @@ def test_f10_salamander_knight_battle():
     result = f10_salamander_kight_battle()
     assert result in [True, False, "draw"]
 
-
 def test_f11_death_paper_scissors():
    result = f11_death_paper_scissors()
     assert result in [True, False, "draw"]
