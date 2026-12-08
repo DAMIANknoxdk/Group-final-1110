@@ -1,12 +1,6 @@
 import random
 
 # List of our functions
-def f1_randomizer():
-    b = 1
-
-def f2_the_adversary():
-    c = 2
-
 def f3_guess_the_code(word):
     '''This function is designed to have the user guess the answer to a riddle. 
     The riddle is the 'code' that the user has five chances to guess or else the loop breaks.
