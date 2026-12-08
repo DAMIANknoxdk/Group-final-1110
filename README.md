@@ -70,7 +70,9 @@ For the sword_shield_spell function, I used a list containing the three possible
 
 ## How to run it
 pip install -r requirements.txt
-python3 project.py
+NOT APPLICABLE: our code only imports RANDOM, which is already included in Python.
+Run the following command in your terminal:
+python3 Choose_Your_Adventure.py
 
 ## How to run the tests
 pytest test_Choose_Your_Adventure.py
@@ -109,3 +111,4 @@ Damian:
   
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
+NOT APPLICABLE
