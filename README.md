@@ -99,6 +99,7 @@ Damian:
 - frog
 - f9_random_attack
 - f10_salamander_knight_battle
+- f11_death_paper_scissors
   
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
