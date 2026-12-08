@@ -434,39 +434,43 @@ def f10_salamander_knight_battle():
         return False
     else:
         print("Its a draw!")
+        return "draw"
         
 def f11_death_paper_scissors():
     """This function has the user play rock, paper, scissors against the salamander king, but the salamander\n king can also kill the user instantly."""
     frog = input("Pick rock, paper, or scissors").lower()
-    while frog not in ["rock", "paper", "scissors"]:
-        print("Invalid choice, please try again.")
-        frog = input("Pick rock, paper, or scissors").lower()
+    while True:
+        frog = input("Choose rock, paper or scissors:").lower()
+        
+        while frog not in ["rock", "paper", "scissors"]:
+            print("Invalid choice, please try again.")
+            frog = input("Pick rock, paper, or scissors").lower()
     
-    salamander_king = random.choice(["death", "rock", "paper", "scissors"])
+        salamander_king = random.choice(["death", "rock", "paper", "scissors"])
 
-    print ("You chose:", frog)
-    print("Salamander king chose:", salamander_king) 
-    if frog not in ["rock", "paper", "scissors"]:
-        print("Invalid choice, try again")
+        print ("You chose:", frog)
+        print("Salamander king chose:", salamander_king) 
+        if frog not in ["rock", "paper", "scissors"]:
+            print("Invalid choice, try again")
         
-    elif frog == salamander_king:
-        print("It's a tie!")
-        while f11_death_paper_scissors == 
+        elif frog == salamander_king:
+            print("It's a tie!")
+            while f11_death_paper_scissors == 
 
-    elif salamander_king == "death":
-        print("The Salamander king uses wisdom and kills you with a single look")
+        elif salamander_king == "death":
+            print("The Salamander king uses wisdom and kills you with a single look")
         
-    elif (
-        (frog == "rock" and salamander_king == "scissors") or
-         (frog == "paper" and salamander_king == "rock") or
-         (frog == "scissors" and salamander_king == "paper")
-    ):
+        elif (
+            (frog == "rock" and salamander_king == "scissors") or
+            (frog == "paper" and salamander_king == "rock") or
+             (frog == "scissors" and salamander_king == "paper")
+        ):
 
-             print("You have defeated the Salamander King and avenged the lost tadpoles!")
+                 print("You have defeated the Salamander King and avenged the lost tadpoles!")
 
-    else:
-        print("This was the most exhilarating thing of your life, and it has resulted in your demise.\n YOU DIED")
-        return
+        else:
+            print("This was the most exhilarating thing of your life, and it has resulted in your demise.\n YOU DIED")
+            return False
       
     
 
@@ -477,26 +481,36 @@ def frog():
     print("You have chosen the Frog! Although this character may seem mundane, a heroic journey awaits!")
     print("You look around to and notice you are on the edge of a pond, safe within the reeds. Deep in the water\na faint purple glow catches your attention")
     print("Do you wish to follow the glow or end your story now?")
+    
           choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
+
           while choice_1 not in ["1", "2"]:
               
               print()
               print("Invalid choice. Please try again")
               choice_1 = input("Type '1' to follow the glow, or '2' to end the story now")
-          if choice_1 == "1":
+              
+           if choice_1 == "2": 
+              print("You are found by a princess who transforms you into a man with a kiss. The two of you live happily ever after.") 
+              return
+
+          elif choice_1 == "1":
               print("It seems curiosity has gotten the best of you. With one mighty leap you hop to the water.")
               print("As your eyes breach the water, you get a closer look at this glow, a sense of dread fills your\n chest and you immeadiately regret your descion")
               print("The glow is coming from the entrance of an underwater temple.. The temple of.. THE SALAMANDER!?!?")
               print("You must enter the temple for the sake of the tadpoles lost to these beasts.")
               
-              
+          battle_result = f10_salamander_knight_battle()
+          while battle_reult == "draw":
+              print()
+              print("It is a draw! Try again.")
+              battle_result = f10_salamander_knight_battle()
                     
-           elif choice_1 == "2": 
-              print("You are found by a princess who transforms you into a man with a kiss. The two of you live happily ever after.") 
-              return
+          
           if f10_salamander_knight_battle() == False:
               print()
               print("YOU DIED")
+              return
               
           if f10_salamander_knight_battle() == True:
               print()
@@ -506,7 +520,16 @@ def frog():
               print("But he's been withered by the grips of time, you observe short, shallow breaths bubble from\n his lungs and think to yourself, why would an amphibian without gills have an underwater palace?")
               print("Neverless you advance with a knot in your chest and fists in balls.")
               print("Since the king is old and decrepit you agree to play a game of rock, paper, scissors.. For eachother lives!")
+              
+          king_battle = f11_death_paper_scissors()
 
+          if king_battle == True:
+              print()
+              print("You have defeated the Salamander King and avenged the lost tadpoles!")
+
+elif king_battle == false:
+    print()
+    print("YOU DIED")
 
 def main():
     choice_0 = input("Type '1' to select the dwarf riding a goat, type '2' to select the wizard raccoon, or type '3' to select the frog.")
