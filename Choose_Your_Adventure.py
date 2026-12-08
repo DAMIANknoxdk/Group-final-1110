@@ -416,10 +416,11 @@ def f9_random_attack(attacker_power,attacker_armor, defender_power, defender_arm
     if damage < 0:
         damage = 0
     return damage
+    
 def f10_salamander_knight_battle():
     """This function sets armor levels and attacker power on a scaled randomizer"""
     attacker_power = random.randint(6, 15)
-    attacker_armor = 10    
+    attacker_armor = 4    
     defender_power = random.randint(1, 10)
     defender_armor = 8
     print("You enter the temple and immediately see an adversary, although you are larger you can tell this\n salamander knight has the potential to cause you great harm.")
@@ -462,6 +463,7 @@ def f11_death_paper_scissors():
 
         elif salamander_king == "death":
             print("The Salamander king uses wisdom and kills you with a single look")
+            print("YOU DIED!!!")
             return False
         
         elif (
@@ -529,15 +531,9 @@ def frog():
             print("Neverless you advance with a knot in your chest and fists in balls.")
             print("Since the king is old and decrepit you agree to play a game of rock, paper, scissors.. For eachother lives!")
               
-        king_battle = f11_death_paper_scissors()
+            f11_death_paper_scissors()
 
-        if king_battle is True:
-            print()
-            print("You have defeated the Salamander King and avenged the lost tadpoles!")
-
-        else:
-            print()
-            print("YOU DIED")
+       
 
 
 def main():
