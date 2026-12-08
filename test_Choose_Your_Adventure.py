@@ -55,12 +55,14 @@ def test_f9_random_attack():
   assert f9_random_attack(12, 10, 8, 6) == 6
   assert f9_random_attack(6, 10, 8, 6) == 0
 
-def test_f10salamander_knight_battle():
-
+def test_f10_salamander_knight_battle():
+    result = f10_salamander_kight_battle()
+    assert result in [True, False, "draw"]
 
 
 def test_f11_death_paper_scissors():
-  
+   result = f11_death_paper_scissors()
+    assert result in [True, False, "draw"]
 
 
 
