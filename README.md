@@ -1,6 +1,6 @@
 # Choose Your Own Adventure Python Game
 
-#### Interactive app: <Google AI Studio app URL>
+#### Interactive app: https://choose-your-adventure-python-game.ai.studio
 #### Team: Frances, Damian, Diego — COMP 1110, Fall 2026
 #### Repository: <GitHub URL>
 
