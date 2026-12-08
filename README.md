@@ -31,6 +31,9 @@ project.py — what main() does, and what each of your functions is for.
 - wizard_raccoon function controls the Wizard Raccoon's entire storyline, connecting all challenges and determining wheter the player wins or loses the adventure.
 - f9_random_attack function randomizes attack values within a given range for the proceeding function.
 - f10_salamander_knight_battle this function has the user deal a random amount of damage to the adversary, and the adversary to do the same, resulting in win, defeat or draw.
+- f11_death_paper_scissors has the user input rock, paper or scissors, while the opponent has the option death, rock, paper or scissors on a randomizer.
+  If the opponent uses death, the user dies instantly. Otherwise, the regular rules of rock, paper, scissors apply.
+  
 
 test_project.py — what each test checks.
 
