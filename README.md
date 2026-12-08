@@ -60,7 +60,13 @@ Why a dictionary here, why a list there, what you tried first and abandoned.
 This is the section I read most closely. Explain your reasoning, not just your
 structure.
 
-At first we had tried writing each character's story as a part of the main() function, but this made it very long and difficult to edit and navigate. Instead, we made each character's story into an individual function that is called by the main() function when the user selects their character. This made it much easier to make changes to the individual storylines without altering the entire main() function.
+At first I had tried writing each character's story as a part of the main() function, but this made it very long and difficult to edit and navigate. Instead, we made each character's story into an individual function that is called by the main() function when the user selects their character. This made it much easier to make changes to the individual storylines without altering the entire main() function.
+
+For the guess_the_code function, I used a while loop to give the player multiple chances to guess the correct answer to the goblin's riddle. I also used a counter to keep track of how many incorrect guesses the player had made. I chose this approach because I wanted the player to have five attempts rather than only one. I used return True and return False to communicate whether the player succeeded or failed, which allows the main storyline to decide whether the adventure should continue or end.
+
+For the shift_letter and encode functions, I decided to separate the encoding process into two functions to make the code easier to organize and reuse. The f4a_shift_letter() function handles shifting one individual letter, while f4b_encode() loops through the entire message and applies that function to each character. I used a string containing the alphabet rather than creating a dictionary to connect each letter to its position. This allowed me to use the ord() function and modulo (%) to calculate the new letter. I chose this approach because it was simpler than manually creating a dictionary of letter positions.
+
+For the sword_shield_spell function, I used a list containing the three possible moves (sword, shield, and spell) with random.choice() to select the bandit's move. I chose a list because I needed to store a small collection of possible choices that the computer could randomly select from. I then used conditional statements to compare the player's move with the bandit's move and determine whether the player won, lost, or tied. I also used return values so that the storyline could respond differently depending on the outcome.
 
 ## How to run it
 pip install -r requirements.txt
