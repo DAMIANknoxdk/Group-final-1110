@@ -7,7 +7,13 @@
 ## Description
 What the project does, and for whom. Several paragraphs.
 
-Our project is a choose-your-own adventure game where each decision progresses the story in a different direction. You start by choosing your character. There is a dwarf riding a goat, a wizard raccoon, and a frog to choose from. Each character has their own story with minigames to play and different endings depending on how the user interacts with the code. 
+Our project is a Python-based, text-driven Choose Your Own Adventure game that allows players to experience an interactive fantasy adventure. At the beginning of the game, players are introduced to three different characters: a dwarf riding a goat, a wizard raccoon, and a frog. Each character has their own unique storyline, challenges, and possible endings. Players select their character and progress through the adventure by making decisions that influence how their story unfolds.
+
+Throughout the game, players encounter a variety of challenges, including riddles, puzzles, magical duels, potion-making challenges, and battles against enemies. Each challenge requires the player to interact with the program by entering choices or solving problems. Some challenges rely on the player's knowledge and problem-solving skills, while others incorporate randomized outcomes to make gameplay less predictable. Depending on the decisions players make and their success in overcoming challenges, they may reach different endings, including both victories and game-over scenarios.
+
+The project is intended for people who enjoy fantasy, interactive storytelling, and decision-based games. It is particularly suited to casual gamers and individuals looking for a simple, accessible gaming experience that does not require advanced gaming equipment or technical knowledge. Since the game is entirely text-based, players only need a computer that can run Python to play.
+
+Our game provides entertainment, encourages players to think critically, and consider the consequences of their decisions. Its different characters and storylines also encourage replayability, as players can restart the game and experience adventures they did not choose during their previous playthrough. Overall, the goal of the project was to create an entertaining and engaging experience that combines creative storytelling with fundamental programming concepts.
 
 ## The files
 project.py — what main() does, and what each of your functions is for.
@@ -51,7 +57,6 @@ This is the section I read most closely. Explain your reasoning, not just your
 structure.
 
 At first we had tried writing each character's story as a part of the main() function, but this made it very long and difficult to edit and navigate. Instead, we made each character's story into an individual function that is called by the main() function when the user selects their character. This made it much easier to make changes to the individual storylines without altering the entire main() function.
-
 
 ## How to run it
 pip install -r requirements.txt
