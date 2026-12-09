@@ -53,9 +53,6 @@ test_Choose_Your_Adventure.py — what each test checks.
 - The test_main function checks whether main exists and is a callable function.
 - The test_dwarf_on_a_goat function checks that the Dwarf storyline function exists and is callable.
 - The test_frog checks that the Frog storyline function exists and is callable.
-requirements.txt — which libraries, and why you need them.
-
-data/ — what is in it and where it came from.
 
 ## Design decisions
 Why a dictionary here, why a list there, what you tried first and abandoned.
@@ -130,4 +127,4 @@ Damian:
   
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
-COMP 1110 Course Website was used as a reference for ideas and guidance when developing the Python code.
+- COMP 1110 Course Website was used as a reference for ideas and guidance when developing the Python code.
