@@ -68,9 +68,9 @@ For the shift_letter and encode functions, I decided to separate the encoding pr
 
 For the sword_shield_spell function, I used a list containing the three possible moves (sword, shield, and spell) with random.choice() to select the bandit's move. I chose a list because I needed to store a small collection of possible choices that the computer could randomly select from. I then used conditional statements to compare the player's move with the bandit's move and determine whether the player won, lost, or tied. I also used return values so that the storyline could respond differently depending on the outcome.
 
-For f10_salamander_knight_battle 
+For f10_salamander_knight_battle the function starts by using rand.int on a scale to increase the chances of the user winning. The scale for the user goes from 1-10 while the salamander knight scale goes from 6-10. the armor levels are pre set, also to increase the odds of the user winning. Initially, I tried to include f9_random_attack in this function, but that was not working so instead f10 calls f9 to use the randomizer. Frog damage is calculated by subtracting attack power by armor level and the reverse is done for the salamander knight. The three different return statements (True, False and "draw") are used in main to decided if the story continues, ends or if its a draw. 
 
-For f11_death_paper_scissors
+For f11_death_paper_scissors uses a while loop. This is necessary for the function to work as the possibility of a draw is likely. To make the story more interactive, the user must choose an input of rock, paper or scissors. The opponent (the Salamander King) also has the options plus a death option, which instantly kills the user (I thought it would make the game more interesting, and its kind of funny). The opponents options are in a list, random. is used so that there is a 25% chance of any option being called. False is returned any time the user looses any traditional was in a game of rock paper scissors, and whenever the opponent uses the special death function. True is called whenever the user wins. No return is used when there is a draw so that the user can try again.
 
 ## How to run it
 pip install -r requirements.txt --
