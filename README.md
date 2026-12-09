@@ -68,6 +68,10 @@ For the shift_letter and encode functions, I decided to separate the encoding pr
 
 For the sword_shield_spell function, I used a list containing the three possible moves (sword, shield, and spell) with random.choice() to select the bandit's move. I chose a list because I needed to store a small collection of possible choices that the computer could randomly select from. I then used conditional statements to compare the player's move with the bandit's move and determine whether the player won, lost, or tied. I also used return values so that the storyline could respond differently depending on the outcome.
 
+For f10_salamander_knight_battle 
+
+For f11_death_paper_scissors
+
 ## How to run it
 pip install -r requirements.txt --
 NOT APPLICABLE: our code only imports RANDOM, which is already included in Python.
